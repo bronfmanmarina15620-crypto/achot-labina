@@ -916,3 +916,13 @@ html[lang="am"] body.cubical :is(.pick,.how-four li,.contact-box h2){font-family
 @media(max-width:420px){
  html[lang="ru"] .cubical .profile-id h2{font-size:20px}
 }
+
+@media(max-width:799.98px){
+ html body.cubical #how .how-four{grid-template-columns:minmax(0,1fr);width:100%;box-sizing:border-box}
+ html body.cubical #how .how-four li{flex-direction:row;align-items:center;justify-content:flex-start;gap:12px;min-height:0;width:100%;box-sizing:border-box}
+}
+@media(min-width:800px){
+ html body.cubical #how .how-four{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+
+.cubical #how .how-num{flex:0 0 32px;width:32px;min-width:32px;height:32px;box-sizing:border-box}
