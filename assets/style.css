@@ -876,3 +876,31 @@ html.a11y-noanim .cubical .pick,html.a11y-noanim .cubical .case{transition:none!
 html.a11y-contrast .pick{background:#383838!important;border-color:#777!important;color:#F2F2F2!important;box-shadow:none!important}
 html.a11y-contrast .pick-icon{background:#454545!important;color:#F2F2F2!important;border:1px solid #999}
 html.a11y-contrast .contact-email a{color:#fff!important}
+
+
+/* ===== Floating WhatsApp button, stacked above accessibility ===== */
+.wa-float{
+ position:fixed;bottom:82px;inset-inline-end:16px;z-index:900;
+ width:54px;height:54px;box-sizing:border-box;border-radius:50%;
+ display:flex;align-items:center;justify-content:center;
+ background:#1B8F4A;color:#fff;border:2px solid #fff;
+ box-shadow:0 6px 18px rgba(16,43,56,.30);text-decoration:none!important;
+}
+.wa-float:hover{background:#16803F}
+.wa-float svg{width:31px;height:31px;fill:currentColor;flex:none}
+.wa-float:focus-visible{outline:3px solid #B82656;outline-offset:3px}
+.a11y-widget .a11y-panel{bottom:132px;max-height:calc(100vh - 158px);max-height:calc(100dvh - 158px)}
+.footer{padding-bottom:calc(154px + env(safe-area-inset-bottom,0px))}
+html{scroll-padding-bottom:150px;scroll-padding-top:12px}
+@media(max-width:420px){
+ .wa-float{bottom:74px;inset-inline-end:12px;width:50px;height:50px}
+ .a11y-widget .a11y-panel{bottom:124px;max-height:calc(100vh - 146px);max-height:calc(100dvh - 146px)}
+ .footer{padding-bottom:calc(146px + env(safe-area-inset-bottom,0px))}
+ html{scroll-padding-bottom:142px}
+}
+html.a11y-contrast body .wa-float{
+ background:#383838!important;color:#F2F2F2!important;border-color:#D0D0D0!important;
+ box-shadow:0 4px 14px rgba(0,0,0,.4);
+}
+html.a11y-contrast body .wa-float:focus-visible{outline:3px solid #fff!important;outline-offset:3px}
+@media print{.wa-float{display:none}}

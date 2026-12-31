@@ -81,6 +81,26 @@
           '<li><a href="' + esc(T.privacy_href) + '">' + esc(T.privacy_link) + '</a></li>' +
         '</ul>' +
       '</div>';
+    var waLabels = {
+      he: 'כתבו לי בוואטסאפ',
+      ru: 'Напишите мне в WhatsApp',
+      en: 'Message me on WhatsApp',
+      ar: 'راسلوني عبر واتساب',
+      am: 'በዋትስአፕ ይጻፉልኝ'
+    };
+    var wa = document.createElement('a');
+    wa.className = 'wa-float';
+    wa.href = 'https://wa.me/message/IDUCC5YO2XEQO1';
+    wa.target = '_blank';
+    wa.rel = 'noopener';
+    wa.setAttribute('aria-label', T.whatsapp || waLabels[(html.lang || 'he').slice(0, 2)] || waLabels.he);
+    wa.innerHTML = '<svg focusable="false" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7a10.3 10.3 0 0 0 4 3.5c1.5.6 2 .7 2.8.6.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.4Z"/></svg>';
+    var waAside = document.createElement('aside');
+    waAside.className = 'wa-float-wrap';
+    waAside.setAttribute('aria-label', wa.getAttribute('aria-label'));
+    waAside.appendChild(wa);
+    document.body.appendChild(waAside);
+
     document.body.appendChild(root);
 
     var btn = root.querySelector('.a11y-toggle');
