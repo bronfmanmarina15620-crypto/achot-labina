@@ -644,3 +644,11 @@ html[lang="ar"] body.home-he .hero :is(h1,p){font-family:'Noto Sans Arabic','Rub
 html[lang="am"] body.home-he :is(.home-brand,.home-service h3,.home-service p,.home-once,.home-privacy,.home-more,.home-about h2,.home-about p,#trust h2),
 html[lang="am"] body.home-he .hero :is(h1,p){font-family:'Noto Sans Ethiopic','Rubik','Heebo',sans-serif}
 html[lang="ar"] body.home-he .headline,html[lang="am"] body.home-he .headline{line-height:1.4}
+
+/* Cancellation policy, next to prices */
+.home-he .home-cancellation{max-width:860px;margin:18px auto 0;padding:14px 18px;background:#fff;border:1.5px solid rgba(27,107,104,.28);border-radius:14px;color:var(--ink);font-size:17px;line-height:1.55;text-align:center;text-wrap:balance}
+.home-he .home-cancellation strong{color:var(--teal-deep);font-weight:700}
+html[lang="ar"] body.home-he .home-cancellation{font-family:'Noto Sans Arabic','Rubik','Heebo',sans-serif;line-height:1.7}
+html[lang="am"] body.home-he .home-cancellation{font-family:'Noto Sans Ethiopic','Rubik','Heebo',sans-serif;line-height:1.7}
+html.a11y-contrast body.home-he .home-cancellation{background:#383838 !important;border-color:#777 !important;color:#F2F2F2 !important}
+html.a11y-contrast body.home-he .home-cancellation strong{color:#F2F2F2 !important}
