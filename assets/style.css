@@ -904,3 +904,15 @@ html.a11y-contrast body .wa-float{
 }
 html.a11y-contrast body .wa-float:focus-visible{outline:3px solid #fff!important;outline-offset:3px}
 @media print{.wa-float{display:none}}
+
+html[lang="ar"] body.cubical :is(.pick,.how-four li,.contact-box h2){font-family:'Noto Sans Arabic','Rubik','Heebo',sans-serif}
+html[lang="am"] body.cubical :is(.pick,.how-four li,.contact-box h2){font-family:'Noto Sans Ethiopic','Rubik','Heebo',sans-serif}
+@media(max-width:799px){
+ html:not([lang="he"]) .cubical .how-four{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ html:not([lang="he"]) .cubical .how-four li{flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:8px}
+ html:not([lang="he"]) .cubical .how-four li span{min-width:0;overflow-wrap:anywhere}
+ html:not([lang="he"]) .cubical .profile-id{min-width:0;overflow-wrap:break-word}
+}
+@media(max-width:420px){
+ html[lang="ru"] .cubical .profile-id h2{font-size:20px}
+}
