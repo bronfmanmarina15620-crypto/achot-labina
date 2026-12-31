@@ -703,7 +703,8 @@ html[lang="am"] body.home-he .home-price-line{font-family:'Noto Sans Ethiopic','
   background:linear-gradient(160deg,#F4E7EA,#E7F1EF);
   border:2px dashed rgba(27,107,104,.45);color:var(--teal-deep);
 }
-.profile-photo svg{width:42px;height:42px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.profile-photo{display:block;flex:none;object-fit:cover;object-position:center;border:2px solid #fff;box-shadow:0 0 0 1.5px rgba(27,107,104,.35)}
+@media(min-width:800px){.profile-photo{width:112px;height:112px;min-width:112px}}
 .profile-id h2{text-align:start;margin:0 0 2px;font-size:24px}
 .profile-name{font-family:'Rubik','Heebo',sans-serif;font-weight:700;font-size:18px;margin:0}
 .profile-role{color:var(--berry-deep);font-weight:700;margin:2px 0 0}
@@ -809,3 +810,7 @@ html.a11y-contrast .case-kicker{
   background:#383838 !important;border-color:#777 !important;color:#F2F2F2 !important;
 }
 html.a11y-contrast .how-num{background:#454545 !important;color:#F2F2F2 !important;border:1px solid #999}
+
+html.a11y-contrast .profile-facts dt,
+html.a11y-contrast .profile-facts dd,
+html.a11y-contrast .profile-more summary{color:#F2F2F2 !important}
