@@ -30,7 +30,7 @@
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <link rel="preload" href="../assets/logo.webp" as="image" type="image/webp">
 <link rel="stylesheet" href="../assets/fonts.css">
-<link rel="stylesheet" href="../assets/style.css?v=20261231a11y">
+<link rel="stylesheet" href="../assets/style.css?v=20261231all">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -48,11 +48,14 @@
 <script>window.ACHOT_A11Y_TEXT = {"menu_btn": "የተደራሽነት ምናሌ", "menu_title": "የተደራሽነት ቅንብሮች", "close": "የተደራሽነት ምናሌን ዝጋ", "font_up": "ጽሑፉን አሳድግ", "font_down": "ጽሑፉን አሳንስ", "font_status": "የጽሑፍ መጠን", "contrast": "ከፍተኛ ንፅፅር", "links": "አገናኞችን አጉላ", "readable": "ለማንበብ ቀላል ፊደል", "noanim": "እንቅስቃሴዎችን አቁም", "reset": "ቅንብሮችን ወደ ነባሪ መልስ", "on": "በርቷል", "off": "ጠፍቷል", "statement_link": "የተደራሽነት መግለጫ", "privacy_link": "የግላዊነት ፖሊሲ", "statement_href": "accessibility.html", "privacy_href": "privacy.html"};</script>
 <script src="../assets/a11y.js"></script>
 </head>
-<body>
+<body class="home-he">
 <a class="skip-link" href="#main">ወደ ዋናው ይዘት ይዝለሉ</a>
 
-
-<nav class="langbar" aria-label="ቋንቋ ይምረጡ">
+<header class="home-header" id="top">
+  <div class="home-top">
+    <div class="wrap home-top-inner">
+      <a class="home-brand" href="./"><img src="../assets/logo.webp" width="48" height="48" alt=""><span>አሆት ላቢና</span></a>
+      <nav class="langbar" aria-label="ቋንቋ ይምረጡ">
   <div class="wrap">
     <div class="lang-switch">
       <span class="lang-item"><a href="../" lang="he" hreflang="he">עברית</a><span class="sep" aria-hidden="true">·</span></span>
@@ -63,72 +66,47 @@
     </div>
   </div>
 </nav>
-
-<header class="hero" id="top">
-<!-- MARINA badge: small, clean, in the top-left corner -->
-<img class="marina-badge" src="../assets/marina-badge.webp" width="160" height="160" alt="MARINA">
-  <div class="wrap hero-inner">
-    <img class="hero-logo" src="../assets/logo.webp" width="560" height="560" alt="አሆት ላቢና by MARINA">
-    <p class="pill"><span>የነርስ ትዕግስት</span><i aria-hidden="true"></i><span>የሶፍትዌር መሐንዲስ እውቀት</span></p>
-    <h1 class="headline">አንድ ጊዜ ይማሩ፣ <span class="accent">በራስዎ ይቀጥሉ</span></h1>
-    <p class="sub"><span>በግል ስብሰባ ሁሉንም ነገር በራስዎ ያደርጋሉ፣ እኔም ከጎንዎ ነኝ።</span> <span>ከሚቀጥለው ቀን ጀምሮ ሁሉም ነገር ሙሉ በሙሉ የእርስዎ ይሆናል።</span></p>
-    <a class="btn btn-wa" href="https://wa.me/972528995094" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7a10.3 10.3 0 0 0 4 3.5c1.5.6 2 .7 2.8.6.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.4Z"/></svg>
-      በዋትስአፕ ቀጠሮ ለመያዝ
-    <span class="sr-only"> (በአዲስ መስኮት ይከፈታል)</span></a>
-    <p class="hero-note"><span>በቤትዎ ውስጥ ከ3–5 ሰዓት የግል ስብሰባ</span><span>ራዕናና እና መካከለኛው የአገሪቱ ክፍል</span></p>
+      <!-- MARINA badge: small, clean, in the top-left corner -->
+      <img class="marina-badge" src="../assets/marina-badge.webp" width="160" height="160" alt="MARINA">
+    </div>
+  </div>
+  <div class="hero">
+    <div class="wrap hero-inner">
+      <h1 class="headline">በዙሪያዎ ያሉት ሰዎች ሁሉ ሰው ሰራሽ አስተውሎት እየተጠቀሙ ነው፣ እርስዎ ግን እንዴት እንደሚሠራ አያውቁም?</h1>
+      <p class="sub">ወደ ቤትዎ አንድ ጊዜ ብቻ መጥቼ ሁሉንም ነገር በትዕግስት አሳያለሁ፣ አስረዳለሁ። ከዚያ በኋላ በራስዎ ይቀጥላሉ።</p>
+      <p class="home-once"><strong>ከ3–5 ሰዓት የሚወስድ አንድ ስብሰባ ብቻ ነው፣ የደንበኝነት ምዝገባ አይደለም።</strong></p>
+      <p class="home-privacy"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg><span>በራስዎ መሣሪያዎች ላይ እንሠራለን። የይለፍ ቃላትዎን ወይም ከመሣሪያዎችዎ ማንኛውንም መረጃ እኔ አላስቀምጥም።</span></p>
+      <a class="btn btn-wa" href="https://wa.me/message/IDUCC5YO2XEQO1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7a10.3 10.3 0 0 0 4 3.5c1.5.6 2 .7 2.8.6.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.4Z"/></svg><span>በዋትስአፕ ይጻፉልኝ</span><span class="sr-only"> (በአዲስ መስኮት ይከፈታል)</span></a>
+      <p class="hero-note">ራዕናና እና መካከለኛው የአገሪቱ ክፍል</p>
+    </div>
   </div>
 </header>
 
 <main id="main" tabindex="-1">
-
 <section class="section" id="services" aria-labelledby="services-title">
   <div class="wrap">
-    <div class="section-label"><span class="line l" aria-hidden="true"></span><h2 id="services-title">ምን ማዘጋጀት እና በራስዎ ማስተዳደር ይችላሉ?</h2><span class="line r" aria-hidden="true"></span></div>
-    <ul class="cards">
-      <li class="card"><span class="icon berry"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span><span>የግል መተግበሪያዎችን እና ድረ-ገጾችን መገንባት</span></li>
-      <li class="card"><span class="icon teal"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3Z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15Z"/></svg></span><span>ለሕይወት ማንኛውም ዘርፍ ብልጥ ረዳቶች</span></li>
-      <li class="card"><span class="icon teal"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><span>ዋትስአፕን፣ ኢሜይልን እና የቀን መቁጠሪያን ማስተዳደር</span></li>
-      <li class="card"><span class="icon berry"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15L6 16Z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg></span><span>በራሳቸው የሚደርሱ ማስታወሻዎች እና ማጠቃለያዎች</span></li>
-      <li class="card"><span class="icon berry"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.8-.8 1.8-1.7 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.1 0-.9.7-1.6 1.6-1.6H16a5 5 0 0 0 5-5c0-4-4-7.4-9-7.4Z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10.5" cy="7.5" r="1"/><circle cx="15" cy="7.5" r="1"/></svg></span><span>በራሪ ወረቀቶችን፣ አርማዎችን እና ቪዲዮዎችን መቅረጽ</span></li>
-      <li class="card"><span class="icon teal"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9L12 3.5Z"/></svg></span><span>ለልጆች የመማሪያ እና የጨዋታ መተግበሪያዎች</span></li>
-      <li class="card"><span class="icon teal"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6V3Z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg></span><span>በቅጾች፣ በሰነዶች እና በወረቀት ሥራዎች እገዛ</span></li>
-      <li class="card"><span class="icon berry"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 11l8-7 8 7"/><path d="M6 10v10h12V10"/><path d="M10 20v-6h4v6"/></svg></span><span>በቤት፣ በቤተሰብ እና በጉዞ ሥርዓት መያዝ</span></li>
-      <li class="card"><span class="icon berry"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/><circle cx="16.5" cy="14.5" r="1.5"/></svg></span><span>ወጪዎችን እና የደመወዝ ወረቀቶችን መከታተል</span></li>
-      <li class="card"><span class="icon teal"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 10v4h3l7 4V6l-7 4H4Z"/><path d="M17 9a4 4 0 0 1 0 6"/></svg></span><span>የንግድ ኢንስታግራም እና ፌስቡክ ገጾችን ማዘጋጀት እና ንግድን ማስተዋወቅ</span></li>
-      <li class="card card-more"><span class="icon" aria-hidden="true">∞</span><span><span class="more-part">እና ሌሎች ብዙ ነገሮች —</span> <span class="more-part">ዝርዝሩ ማለቂያ የለውም ✨</span></span></li>
+    <h2 id="services-title">በምን ልርዳዎት?</h2>
+    <ul class="home-services">
+      <li class="home-service home-service-first">
+        <span class="icon teal"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.4-7.5-10A4.2 4.2 0 0 1 12 7.8a4.2 4.2 0 0 1 7.5 2.7c0 5.6-7.5 10-7.5 10Z"/></svg></span>
+        <div><h3>ለአዛውንቶች እና ለጀማሪዎች ሁሉ</h3><p>ሰው ሰራሽ አስተውሎትን ቀደም ብለው ባይሞክሩም በስልክና በኮምፒውተር እረዳዎታለሁ።</p></div>
+      </li>
+      <li class="home-service">
+        <span class="icon berry"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 12h18"/></svg></span>
+        <div><h3>ለንግድ እና ለሥራ</h3><p>መልእክቶች፣ የቀን መቁጠሪያ፣ ሰነዶች እና የንግድዎ ማስተዋወቂያ።</p></div>
+      </li>
+      <li class="home-service">
+        <span class="icon teal"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 11l8-7 8 7"/><path d="M6 10v10h12V10"/><path d="M10 20v-6h4v6"/></svg></span>
+        <div><h3>ለቤት እና ለቤተሰብ</h3><p>ማስታወሻዎች፣ የቤት ጉዳዮችን ማደራጀት እና ጉዞዎችን ማቀድ።</p></div>
+      </li>
     </ul>
-    <p class="soft-note">እነዚህ ጥቂት ምሳሌዎች ብቻ ናቸው። የሚደጋገም ወይም ጊዜዎን የሚወስድ ማንኛውንም ነገር ምናልባት ለሰው ሰራሽ አስተውሎት ማስተላለፍ ይቻላል። ምን እንደሚፈልጉ ይንገሩኝ፣ በስብሰባው አብረን እንገነባዋለን። አስቀድሞ ምንም ማወቅ አያስፈልግም።</p>
-  </div>
-</section>
-
-<section class="section section-alt" id="audience" aria-labelledby="audience-title">
-  <div class="wrap">
-    <div class="section-label"><span class="line l" aria-hidden="true"></span><h2 id="audience-title">ለማን ይስማማል?</h2><span class="line r" aria-hidden="true"></span></div>
-    <ul class="audience">
-      <li><span class="aud-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9l1.5-5h13L20 9"/><path d="M4 9a2.5 2.5 0 0 0 5 0 2.5 2.5 0 0 0 5 0 2.5 2.5 0 0 0 5 0"/><path d="M5.5 11.5V20h13v-8.5"/><path d="M10 20v-5h4v5"/></svg></span><span>የአነስተኛ ንግድ ባለቤቶች</span></li>
-      <li><span class="aud-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 12h18"/></svg></span><span>ጊዜ መቆጠብ የሚፈልጉ ተቀጣሪዎች</span></li>
-      <li><span class="aud-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="8.5" cy="7" r="3"/><circle cx="16.5" cy="9" r="2.2"/><path d="M3 20v-1.5A5.5 5.5 0 0 1 8.5 13a5.5 5.5 0 0 1 5.5 5.5V20"/><path d="M15 14.2a4 4 0 0 1 6 3.4V20"/></svg></span><span>ወላጆች እና ቤተሰቦች</span></li>
-      <li><span class="aud-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.4-7.5-10A4.2 4.2 0 0 1 12 7.8a4.2 4.2 0 0 1 7.5 2.7c0 5.6-7.5 10-7.5 10Z"/></svg></span><span>ከቴክኖሎጂ ጋር የሚቸገሩ አረጋውያን</span></li>
-    </ul>
-  </div>
-</section>
-
-<section class="section" id="how" aria-labelledby="how-title">
-  <div class="wrap">
-    <div class="section-label"><span class="line l" aria-hidden="true"></span><h2 id="how-title">እንዴት ይሠራል?</h2><span class="line r" aria-hidden="true"></span></div>
-    <ol class="steps">
-      <li class="step"><span class="num">1</span><h3>ቀጠሮ እንይዛለን</h3><p>በዋትስአፕ ይጽፉልኝ፣ ሰው ሰራሽ አስተውሎት ለእርስዎ ምን እንዲያደርግ እንደሚፈልጉ ይንገሩኝ።</p></li>
-      <li class="step"><span class="num">2</span><h3>በቤትዎ እንገናኛለን</h3><p>ከ3–5 ሰዓት የግል፣ ፊት ለፊት ስብሰባ፣ በእርስዎ ፍጥነት እና ያለ ጫና።</p></li>
-      <li class="step"><span class="num">3</span><h3>ሁሉንም ነገር በራስዎ ያደርጋሉ</h3><p>በእጅዎ ይሠራሉ፣ እኔም ከጎንዎ ሆኜ እያንዳንዱን እርምጃ በትዕግስት አስረዳለሁ።</p></li>
-      <li class="step"><span class="num">4</span><h3>ከሚቀጥለው ቀን ጀምሮ፣ በራስዎ</h3><p>ከስብሰባው ሁሉም ነገር ተዘጋጅቶ ይወጣሉ፣ በራስዎም መቀጠል ይችላሉ።</p></li>
-    </ol>
+    <p class="home-more">እነዚህ ጥቂት ምሳሌዎች ብቻ ናቸው። አንድ ብልህ ረዳት ብቻ ሳይሆን ለሁሉም ዘርፍ ማለቂያ የሌለው ብዙ ዓይነት ብልህ ረዳቶች አሉ።</p>
   </div>
 </section>
 
 <section class="section section-alt" id="prices" aria-labelledby="prices-title">
   <div class="wrap">
-    <div class="section-label"><span class="line l" aria-hidden="true"></span><h2 id="prices-title">ዋጋዎች</h2><span class="line r" aria-hidden="true"></span></div>
+    <h2 id="prices-title">ዋጋዎች</h2>
     <p class="launch"><span class="launch-badge">የመክፈቻ ቅናሽ</span> ለመጀመሪያዎቹ ደንበኞች 20% ቅናሽ፣ ከጃንዋሪ 2027 ጀምሮ</p>
     <div class="prices">
       <article class="price">
@@ -153,63 +131,34 @@
 
 <section class="section" id="about" aria-labelledby="about-title">
   <div class="wrap">
-    <div class="section-label"><span class="line l" aria-hidden="true"></span><h2 id="about-title">ስለመተዋወቅ ደስ ብሎናል</h2><span class="line r" aria-hidden="true"></span></div>
-    <div class="about">
-      <img class="about-logo" src="../assets/logo.webp" width="560" height="560" alt="" loading="lazy">
-      <div class="about-text">
-        <h3>ማሪና ብሮንፍማን</h3>
-        <p class="about-role">ነርስ እና የቀድሞ የሶፍትዌር መሐንዲስ</p>
-        <p>በትዕግስት፣ ያለ ፍርድ እና በራሳቸው ፍጥነት ሲብራራላቸው ማንኛውም ሰው ከሰው ሰራሽ አስተውሎት ጋር መሥራት መማር ይችላል ብዬ አምናለሁ። ልክ እንደዚሁ እርስዎን አጅባለሁ፦ እርምጃ በእርምጃ፣ ቀላል እና ተፈጥሯዊ እስኪሆን ድረስ።</p>
+    <div class="home-about">
+      <img src="../assets/logo.webp" width="84" height="84" alt="" loading="lazy">
+      <div>
+        <h2 id="about-title">ስንተዋወቅ ደስ ይላል፣ እኔ ማሪና ነኝ</h2>
+        <p>ከራዕናና የሆንኩ ነርስ እና የሶፍትዌር መሐንዲስ ነኝ። ማንኛውንም ጥያቄ፣ በፈለጉት ጊዜ ሁሉ ሊጠይቁኝ ይችላሉ።</p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section section-alt" id="testimonials" aria-labelledby="testimonials-title">
-  <div class="wrap">
-    <div class="section-label"><span class="line l" aria-hidden="true"></span><h2 id="testimonials-title">ደንበኞች ምን ይላሉ</h2><span class="line r" aria-hidden="true"></span></div>
-    <div class="soon">
-      <span class="soon-quote" aria-hidden="true">”</span>
-      <p class="soon-title">በቅርቡ</p>
-      <p class="soon-text">የመጀመሪያዎቹ ደንበኞች አስተያየቶች በቅርቡ እዚህ ይለጠፋሉ።</p>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="trust" aria-labelledby="trust-title">
-  <div class="wrap">
-    <div class="section-label"><span class="line l" aria-hidden="true"></span><h2 id="trust-title">ተደራሽነት እና ግላዊነት – ለእኛም ለእናንተም አስፈላጊ ናቸው</h2><span class="line r" aria-hidden="true"></span></div>
-    <div class="trust-box">
-      <div class="trust-icons" aria-hidden="true">
-        <span><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="4.2" r="2.2"/><path d="M3.5 8.2c2.8.9 5.6 1.3 8.5 1.3s5.7-.4 8.5-1.3"/><path d="M12 9.5v5"/><path d="M12 14.5l-3.2 6.3M12 14.5l3.2 6.3"/></svg></span>
-        <span><svg viewBox="0 0 24 24" focusable="false"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3"/></svg></span>
-      </div>
-      <p>እያንዳንዱ ሰው ድረ-ገጹን እና ዲጂታል አገልግሎቶችን በምቾት መጠቀም እና ስለ መረጃው ምን እንደሚደረግ ማወቅ መቻል አለበት ብለን እናምናለን። ስለዚህ ድረ-ገጹን ለተደራሽነት አስተካክለናል፣ የተደራሽነት መግለጫ እና የግላዊነት ፖሊሲ አሳትመናል፣ እና የተደራሽነት ምናሌ ጨምረናል።</p>
-      <p>ንግድ ካላችሁ፣ የደንበኞችን መረጃ የሚሰበስብ ድረ-ገጽ፣ የንግድ ዋትስአፕ ካላችሁ፣ ወይም የግብይት መልእክቶችን የምትልኩ ከሆነ – በቀጠሮው ጊዜ ማስተካከል የሚገባችሁን ነገሮች አብረን እንመለከታለን፦ ግላዊነት፣ ተደራሽነት፣ የግብይት መልእክት መላክ ሕጎች እና ሌሎች መስፈርቶች። በዚህ መንገድ አስፈላጊ ነገር አይዘነጋም፣ እና ትርጉሙንም ትረዳላችሁ።</p>
-      <p class="trust-note">ይህ ድጋፍ እና መመሪያ ነው እንጂ የሕግ ምክር አይደለም። አስፈላጊ ሲሆን ወደ ባለሙያ እንድትሄዱ እንመክራለን።</p>
-      <div class="trust-links">
-        <a href="accessibility.html">የተደራሽነት መግለጫ</a>
-        <a href="privacy.html">የግላዊነት ፖሊሲ</a>
-      </div>
-    </div>
+<section class="section section-alt" id="trust" aria-labelledby="trust-title">
+  <div class="wrap home-trust">
+    <h2 id="trust-title">ተደራሽነት እና ግላዊነት</h2>
+    <p>ድረ ገጹ ለሁሉም ሰው ተደራሽ እንዲሆን ተስተካክሏል። በታችኛው ማዕዘን ጽሑፍን ለማሳደግ እና ሌሎች ቅንብሮችን ለመቀየር የሚያስችል ምናሌ አለ።</p>
+    <p>ንግድ ካለዎት፣ በስብሰባው ግላዊነትን፣ ተደራሽነትን እና የማስታወቂያ መልእክቶችን የመላክ ሕጎችንም እንመለከታለን። ይህ መመሪያ ብቻ ነው እንጂ የሕግ ምክር አይደለም።</p>
   </div>
 </section>
 
 <section class="section contact" id="contact" aria-labelledby="contact-title">
   <div class="wrap">
     <div class="contact-box">
-      <h2 id="contact-title">መጀመር ይፈልጋሉ? እንነጋገር</h2>
-      <p class="contact-sub">በዋትስአፕ ይጻፉልኝ፣ ለእርስዎ የሚስማማውን ስብሰባ አብረን እናገኛለን።</p>
-      <a class="btn btn-wa btn-lg" href="https://wa.me/972528995094" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7a10.3 10.3 0 0 0 4 3.5c1.5.6 2 .7 2.8.6.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.4Z"/></svg>
-        በዋትስአፕ መልእክት መላክ
-      <span class="sr-only"> (በአዲስ መስኮት ይከፈታል)</span></a>
+      <h2 id="contact-title">ተጨማሪ መስማት ይፈልጋሉ?</h2>
+      <p class="contact-sub">ይጻፉልኝ፣ በቤትዎ የምናደርገውን ስብሰባ እንወስናለን።</p>
+      <a class="btn btn-wa" href="https://wa.me/message/IDUCC5YO2XEQO1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7a10.3 10.3 0 0 0 4 3.5c1.5.6 2 .7 2.8.6.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.4Z"/></svg><span>በዋትስአፕ መልእክት መላክ</span><span class="sr-only"> (በአዲስ መስኮት ይከፈታል)</span></a>
       <ul class="contact-list">
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg><a href="https://wa.me/972528995094" target="_blank" rel="noopener"><bdi dir="ltr">052-8995094</bdi><span class="sr-only"> (በአዲስ መስኮት ይከፈታል)</span></a></li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5L12 13l8.5-6.5"/></svg><a href="mailto:achot.labina@gmail.com"><bdi dir="ltr">achot.labina@gmail.com</bdi></a></li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg><span>ራዕናና እና መካከለኛው የአገሪቱ ክፍል</span></li>
+        <li><a href="tel:+972528995094"><bdi dir="ltr">052-8995094</bdi></a></li>
+        <li><a href="mailto:achot.labina@gmail.com"><bdi dir="ltr">achot.labina@gmail.com</bdi></a></li>
       </ul>
-
       <!--
         SOCIAL LINKS — להוספה בהמשך (פייסבוק / אינסטגרם / טיקטוק / יוטיוב)
         כשיהיו קישורים: להסיר את ההערות מסביב לבלוק שלמטה, למלא את כתובות הקישורים,
@@ -224,7 +173,6 @@
     </div>
   </div>
 </section>
-
 </main>
 
 <footer class="footer">

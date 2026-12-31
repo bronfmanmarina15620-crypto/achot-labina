@@ -637,3 +637,10 @@ html.a11y-contrast body .a11y-widget .a11y-switch:focus-visible{outline-offset:-
  .home-he .marina-badge{position:absolute;left:22px;top:12px}
  .home-he .home-service{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:22px 20px}
 }
+
+/* Translated homepages using the simplified layout */
+html[lang="ar"] body.home-he :is(.home-brand,.home-service h3,.home-service p,.home-once,.home-privacy,.home-more,.home-about h2,.home-about p,#trust h2),
+html[lang="ar"] body.home-he .hero :is(h1,p){font-family:'Noto Sans Arabic','Rubik','Heebo',sans-serif}
+html[lang="am"] body.home-he :is(.home-brand,.home-service h3,.home-service p,.home-once,.home-privacy,.home-more,.home-about h2,.home-about p,#trust h2),
+html[lang="am"] body.home-he .hero :is(h1,p){font-family:'Noto Sans Ethiopic','Rubik','Heebo',sans-serif}
+html[lang="ar"] body.home-he .headline,html[lang="am"] body.home-he .headline{line-height:1.4}
