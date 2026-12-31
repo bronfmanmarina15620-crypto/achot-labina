@@ -817,3 +817,62 @@ html.a11y-contrast .profile-more summary{color:#F2F2F2 !important}
 
 html[lang="ar"] body.home-he :is(.how-steps li,.profile-card,.profile-card *,#once .home-once,#once > div > p,.case,.case *):not(svg){font-family:'Noto Sans Arabic','Rubik','Heebo',sans-serif}
 html[lang="am"] body.home-he :is(.how-steps li,.profile-card,.profile-card *,#once > div > p,.case,.case *):not(svg){font-family:'Noto Sans Ethiopic','Rubik','Heebo',sans-serif}
+
+/* ===== Cubical-inspired preview ===== */
+.cubical .hero{padding:56px 0 64px}
+.cubical .headline{font-size:clamp(34px,8.4vw,42px);line-height:1.15;max-width:860px;margin:0 auto 18px}
+.cubical .sub{font-size:21px;margin:0;color:var(--ink-soft);font-weight:500}
+.cubical .section{padding:56px 0}
+.cubical main h2{font-size:30px;margin-bottom:26px}
+.cubical #about{padding-top:48px}
+
+.picker{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:920px;margin:0 auto}
+.pick{
+  min-height:132px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;
+  padding:18px 12px;border-radius:22px;text-decoration:none;text-align:center;
+  background:#fff;border:1.5px solid rgba(16,43,56,.10);box-shadow:var(--shadow);
+  font-family:'Rubik','Heebo',sans-serif;font-weight:700;font-size:18px;line-height:1.3;color:var(--ink);
+}
+.pick-icon{width:52px;height:52px;border-radius:16px;display:flex;align-items:center;justify-content:center}
+.pick-icon svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.pick-icon.teal{background:linear-gradient(135deg,rgba(27,107,104,.14),rgba(43,138,130,.18));color:var(--teal-deep)}
+.pick-icon.berry{background:linear-gradient(135deg,rgba(201,44,92,.14),rgba(242,121,107,.18));color:var(--berry)}
+.pick:focus-visible{outline:3px solid var(--berry);outline-offset:3px}
+
+.cubical .how-four{grid-template-columns:1fr 1fr}
+.cubical .how-steps li{min-height:112px}
+.cubical .case{scroll-margin-top:18px}
+.cubical .case-cover{width:100%;height:120px;border-radius:0}
+.cubical .case summary{grid-template-columns:1fr;justify-items:center;text-align:center;padding:0 14px 16px;gap:10px}
+.cubical .case-body{align-items:center;padding-top:4px}
+.cubical .chips-sm{justify-content:center}
+.cubical .case-toggle{display:none}
+.cubical .case-cover svg{width:46px;height:46px}
+
+.cubical .contact-box h2{font-size:28px;line-height:1.25}
+.contact-email{margin:16px 0 0;font-size:17px}
+.contact-email a{color:#FFF7F4;text-decoration:underline;text-underline-offset:3px}
+
+@media (min-width:800px){
+  .cubical .hero{padding:88px 0 96px}
+  .cubical .headline{font-size:58px}
+  .cubical .sub{font-size:26px}
+  .picker{grid-template-columns:repeat(4,1fr);gap:16px}
+  .pick{min-height:168px;font-size:20px}
+  .cubical .how-four{grid-template-columns:repeat(4,1fr)}
+  .cubical .section{padding:72px 0}
+}
+@media (max-width:420px){
+  .cubical .headline{font-size:32px}
+  .pick{min-height:124px;font-size:16.5px}
+}
+
+@media (prefers-reduced-motion:no-preference){
+  .cubical .pick,.cubical .case{transition:transform .18s ease, box-shadow .18s ease}
+  .cubical .pick:hover,.cubical .case:hover{transform:translateY(-2px)}
+}
+html.a11y-noanim .cubical .pick,html.a11y-noanim .cubical .case{transition:none!important;transform:none!important}
+
+html.a11y-contrast .pick{background:#383838!important;border-color:#777!important;color:#F2F2F2!important;box-shadow:none!important}
+html.a11y-contrast .pick-icon{background:#454545!important;color:#F2F2F2!important;border:1px solid #999}
+html.a11y-contrast .contact-email a{color:#fff!important}
