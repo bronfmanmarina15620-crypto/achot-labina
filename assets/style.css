@@ -814,3 +814,6 @@ html.a11y-contrast .how-num{background:#454545 !important;color:#F2F2F2 !importa
 html.a11y-contrast .profile-facts dt,
 html.a11y-contrast .profile-facts dd,
 html.a11y-contrast .profile-more summary{color:#F2F2F2 !important}
+
+html[lang="ar"] body.home-he :is(.how-steps li,.profile-card,.profile-card *,#once .home-once,#once > div > p,.case,.case *):not(svg){font-family:'Noto Sans Arabic','Rubik','Heebo',sans-serif}
+html[lang="am"] body.home-he :is(.how-steps li,.profile-card,.profile-card *,#once > div > p,.case,.case *):not(svg){font-family:'Noto Sans Ethiopic','Rubik','Heebo',sans-serif}
