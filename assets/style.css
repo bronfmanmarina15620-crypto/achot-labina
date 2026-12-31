@@ -37,7 +37,7 @@ a{color:inherit}
   height:46px;
   border-radius:50%;
   box-shadow:0 4px 12px rgba(16,43,56,.18);
-  z-index:5;
+  z-index:7;
 }
 
 /* Hero */
@@ -270,3 +270,80 @@ a{color:inherit}
 }
 
 #services .card-more .more-part{display:inline-block}
+
+/* ===== Language switcher (all languages) ===== */
+.langbar{
+  position:relative;z-index:6;
+  background:#FCF9F6;
+  border-bottom:1px solid rgba(16,43,56,.07);
+  padding:8px 0;
+}
+.langbar .wrap{display:flex;justify-content:center}
+.lang-switch{
+  display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 2px;
+  max-width:100%;
+  font-family:'Rubik','Noto Sans Arabic','Noto Sans Ethiopic','Heebo',sans-serif;
+  font-size:14.5px;font-weight:600;line-height:1.2;
+}
+.lang-switch a{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-height:34px;padding:4px 10px;border-radius:999px;
+  text-decoration:none;color:var(--ink-soft);
+  border:1.5px solid transparent;
+}
+.lang-switch a:hover{background:rgba(184,38,86,.07);color:var(--berry-deep)}
+.lang-switch a[aria-current="page"]{
+  background:rgba(184,38,86,.10);border-color:rgba(184,38,86,.35);color:var(--berry-deep);font-weight:700;
+}
+.lang-switch .lang-item{display:inline-flex;align-items:center;white-space:nowrap}
+.lang-switch .sep{margin-inline:1px;color:rgba(16,43,56,.28);padding:0 1px;user-select:none}
+/* keep the switcher clear of the MARINA corner badge on narrow screens */
+@media (max-width:639px){
+  .langbar{padding-top:62px}
+  .lang-switch{font-size:14px;gap:4px 0}
+  .lang-switch a{padding:4px 8px}
+}
+@media (max-width:359px){
+  .lang-switch{font-size:13px}
+  .lang-switch a{padding:4px 6px}
+}
+@media (min-width:640px){
+  .langbar{padding-inline:90px}
+  .lang-switch{font-size:15.5px}
+}
+
+/* ===== LTR languages (ru / en / am) ===== */
+html[dir="ltr"] body{direction:ltr}
+@media (min-width:960px){
+  html[dir="ltr"] .about{text-align:left}
+}
+
+/* ===== Script-specific typography ===== */
+html[lang="ar"] body{font-family:'Noto Sans Arabic','Rubik','Heebo',sans-serif;line-height:1.75}
+html[lang="ar"] .headline,html[lang="ar"] .pill,html[lang="ar"] .btn,html[lang="ar"] .section-label h2,
+html[lang="ar"] .card,html[lang="ar"] .audience li,html[lang="ar"] .num,html[lang="ar"] .step h3,
+html[lang="ar"] .launch,html[lang="ar"] .price h3,html[lang="ar"] .now,html[lang="ar"] .about-text h3,
+html[lang="ar"] .about-role,html[lang="ar"] .soon-title,html[lang="ar"] .contact-box h2,
+html[lang="ar"] .contact-list li,html[lang="ar"] .footer{
+  font-family:'Noto Sans Arabic','Rubik','Heebo',sans-serif;
+}
+html[lang="ar"] .headline{line-height:1.4}
+html[lang="ar"] .section-label h2{line-height:1.5}
+
+html[lang="am"] body{font-family:'Noto Sans Ethiopic','Rubik','Heebo',sans-serif;line-height:1.7}
+html[lang="am"] .headline,html[lang="am"] .pill,html[lang="am"] .btn,html[lang="am"] .section-label h2,
+html[lang="am"] .card,html[lang="am"] .audience li,html[lang="am"] .num,html[lang="am"] .step h3,
+html[lang="am"] .launch,html[lang="am"] .price h3,html[lang="am"] .now,html[lang="am"] .about-text h3,
+html[lang="am"] .about-role,html[lang="am"] .soon-title,html[lang="am"] .contact-box h2,
+html[lang="am"] .contact-list li,html[lang="am"] .footer{
+  font-family:'Noto Sans Ethiopic','Rubik','Heebo',sans-serif;
+}
+html[lang="am"] .headline{line-height:1.35}
+
+/* long translated headings may wrap instead of overflowing */
+html:not([lang="he"]) .section-label h2{white-space:normal;text-wrap:balance}
+html[lang="ru"] .headline,html[lang="en"] .headline{font-size:clamp(30px,7.6vw,38px)}
+@media (min-width:960px){
+  html[lang="ru"] .headline,html[lang="en"] .headline{font-size:52px}
+  html[lang="am"] .headline{font-size:46px}
+}
