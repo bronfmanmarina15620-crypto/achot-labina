@@ -88,16 +88,15 @@
     var closeBtn = root.querySelector('.a11y-close');
 
     function toggle(key, label) {
-      return '<button type="button" class="a11y-btn a11y-switch" data-key="' + key + '" aria-pressed="false">' +
-        '<span class="a11y-switch-label">' + esc(label) + '</span><span class="a11y-switch-state" aria-hidden="true"></span></button>';
+      return '<button type="button" role="switch" class="a11y-switch" data-key="' + key + '" aria-checked="false">' +
+        '<span class="a11y-switch-label">' + esc(label) + '</span><span class="a11y-switch-track" aria-hidden="true"></span></button>';
     }
     function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 
     function refresh() {
       root.querySelectorAll('.a11y-switch').forEach(function (b) {
         var k = b.getAttribute('data-key');
-        b.setAttribute('aria-pressed', state[k] ? 'true' : 'false');
-        b.querySelector('.a11y-switch-state').textContent = state[k] ? (T.on || '') : (T.off || '');
+        b.setAttribute('aria-checked', state[k] ? 'true' : 'false');
       });
       root.querySelector('.a11y-size-val').textContent = state.size + '%';
       var i = SIZES.indexOf(state.size);
